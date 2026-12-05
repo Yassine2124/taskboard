@@ -1,0 +1,22 @@
+# Dépendances
+node_modules/
+# Fichiers générés
+dist/
+coverage/
+generated/
+*.tsbuildinfo
+# Variables d'environnement (ne jamais versionner les secrets)
+.env
+.env.*
+!.env.example
+# Journaux
+*.log
+# Playwright
+test-results/
+playwright-report/
+# Éditeurs et système
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# Fins de ligne LF partout, même sous Windows (évite les faux changements et les conflits avec Prettier)
+* text=auto eol=lf
