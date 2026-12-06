@@ -1,0 +1,11 @@
+# Les propriétaires du code sont automatiquement demandés en revue sur les pull requests.
+
+# Syntaxe : <motif de fichiers> <@utilisateur ou @organisation/equipe>
+
+# Remplacez les noms ci-dessous par ceux de votre équipe.
+
+- @taskboard/maintainers
+  /apps/api/ @taskboard/backend
+  /apps/web/ @taskboard/frontend
+  /packages/shared/ @taskboard/backend @taskboard/frontend
+  /.github/ @taskboard/maintainers
