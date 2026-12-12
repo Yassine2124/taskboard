@@ -12,6 +12,14 @@
     "apps/*"
   ],
   "scripts": {
+    "dev": "concurrently --names shared,api --prefix-colors auto \"npm run dev -w @taskboard/shared\" \"npm run dev -w @taskboard/api\"",
+    "predev": "npm run build:shared",
+    "build": "npm run build --workspaces --if-present",
+    "build:shared": "npm run build -w @taskboard/shared",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "pretypecheck": "npm run build:shared",
+    "test": "npm run test --workspaces --if-present",
+    "pretest": "npm run build:shared",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -28,6 +36,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "^10.0.1",
+    "concurrently": "^10.1.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "husky": "^9.1.7",
